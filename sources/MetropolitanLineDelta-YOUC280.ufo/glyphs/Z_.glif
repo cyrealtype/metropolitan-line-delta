@@ -6,7 +6,7 @@
     <contour>
       <point x="1290" y="0" type="line"/>
       <point x="1290" y="560" type="line"/>
-      <point x="711" y="560" type="line"/>
+      <point x="710" y="560" type="line"/>
       <point x="1310" y="1400" type="line"/>
       <point x="106" y="1400" type="line"/>
       <point x="106" y="840" type="line"/>
@@ -21,6 +21,10 @@
   <dict>
   <key>com.fontlab.caretAnchors</key>
   <true/>
+  <key>com.fontlab.metricsLeft</key>
+  <string>:Regular</string>
+  <key>com.fontlab.metricsRight</key>
+  <string>:Regular</string>
   <key>public.markColor</key>
   <string>0.604,0.6,1,1</string>
   </dict>

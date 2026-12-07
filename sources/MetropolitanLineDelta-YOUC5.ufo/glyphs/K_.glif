@@ -4,17 +4,22 @@
   <unicode hex="004B"/>
   <outline>
     <contour>
-      <point x="320" y="0" type="line"/>
-      <point x="320" y="664" type="line"/>
-      <point x="952" y="0" type="line"/>
+      <point x="275" y="692" type="line"/>
+      <point x="442" y="840" type="line"/>
       <point x="1240" y="0" type="line"/>
-      <point x="520" y="764" type="line"/>
-      <point x="1240" y="1400" type="line"/>
-      <point x="948" y="1400" type="line"/>
-      <point x="320" y="846" type="line"/>
+      <point x="952" y="0" type="line"/>
+    </contour>
+    <contour>
       <point x="320" y="1400" type="line"/>
-      <point x="100" y="1400" type="line"/>
+      <point x="320" y="0" type="line"/>
       <point x="100" y="0" type="line"/>
+      <point x="100" y="1400" type="line"/>
+    </contour>
+    <contour>
+      <point x="343" y="623" type="line"/>
+      <point x="1224" y="1400" type="line"/>
+      <point x="1240" y="1400" type="line"/>
+      <point x="351" y="614" type="line"/>
     </contour>
   </outline>
   <guideline angle="90" x="606" y="0"/>
@@ -23,6 +28,10 @@
   <dict>
   <key>com.fontlab.caretAnchors</key>
   <true/>
+  <key>com.fontlab.metricsLeft</key>
+  <string>:Regular</string>
+  <key>com.fontlab.metricsRight</key>
+  <string>:Regular</string>
   </dict>
   </lib>
 </glyph>

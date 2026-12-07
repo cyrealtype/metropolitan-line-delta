@@ -32,7 +32,7 @@
   <key>com.fontlab.metricsLeft</key>
   <string>:Regular</string>
   <key>com.fontlab.metricsRight</key>
-  <string>=100</string>
+  <string>:Regular</string>
   </dict>
   </lib>
 </glyph>

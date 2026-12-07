@@ -1,20 +1,25 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <glyph name="K" format="2">
-  <advance width="1264"/>
+  <advance width="1444"/>
   <unicode hex="004B"/>
   <outline>
     <contour>
-      <point x="320" y="0" type="line"/>
-      <point x="320" y="664" type="line"/>
-      <point x="952" y="0" type="line"/>
-      <point x="1240" y="0" type="line"/>
-      <point x="520" y="764" type="line"/>
-      <point x="1240" y="1400" type="line"/>
-      <point x="948" y="1400" type="line"/>
-      <point x="320" y="846" type="line"/>
+      <point x="278" y="695" type="line"/>
+      <point x="442" y="840" type="line"/>
+      <point x="1420" y="0" type="line"/>
+      <point x="1132" y="0" type="line"/>
+    </contour>
+    <contour>
       <point x="320" y="1400" type="line"/>
-      <point x="100" y="1400" type="line"/>
+      <point x="320" y="0" type="line"/>
       <point x="100" y="0" type="line"/>
+      <point x="100" y="1400" type="line"/>
+    </contour>
+    <contour>
+      <point x="206" y="763" type="line"/>
+      <point x="1128" y="1400" type="line"/>
+      <point x="1420" y="1400" type="line"/>
+      <point x="365" y="625" type="line"/>
     </contour>
   </outline>
   <guideline angle="90" x="606" y="0"/>
@@ -23,6 +28,10 @@
   <dict>
   <key>com.fontlab.caretAnchors</key>
   <true/>
+  <key>com.fontlab.metricsLeft</key>
+  <string>:Regular</string>
+  <key>com.fontlab.metricsRight</key>
+  <string>:Regular</string>
   </dict>
   </lib>
 </glyph>
