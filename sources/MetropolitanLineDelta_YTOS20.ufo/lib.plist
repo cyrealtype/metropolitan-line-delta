@@ -45,7 +45,7 @@
     </dict>
   </dict>
   <key>com.schriftgestaltung.appVersion</key>
-  <string>4203</string>
+  <integer>4203</integer>
   <key>com.schriftgestaltung.axes</key>
   <array>
     <dict>
@@ -230,6 +230,7 @@
   <array>
     <string>O</string>
     <string>o</string>
+    <string>J</string>
   </array>
 </dict>
 </plist>
