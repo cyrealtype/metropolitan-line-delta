@@ -7,6 +7,10 @@
     <string>glyphs</string>
   </array>
   <array>
+    <string>XOUC300</string>
+    <string>glyphs.X_O_U_C_300</string>
+  </array>
+  <array>
     <string>public.background</string>
     <string>glyphs.public.background</string>
   </array>

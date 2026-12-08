@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="A" format="2">
+  <advance width="1914"/>
+  <outline>
+    <contour>
+      <point x="482" y="0" type="line"/>
+      <point x="952" y="1052" type="line"/>
+      <point x="1430" y="0" type="line"/>
+      <point x="1890" y="0" type="line"/>
+      <point x="1271" y="1400" type="line"/>
+      <point x="643" y="1400" type="line"/>
+      <point x="22" y="0" type="line"/>
+    </contour>
+    <contour>
+      <point x="1464" y="350" type="line"/>
+      <point x="1386" y="540" type="line"/>
+      <point x="503" y="540" type="line"/>
+      <point x="426" y="350" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+  <dict>
+  <key>com.fontlab.caretAnchors</key>
+  <true/>
+  <key>com.fontlab.metricsLeft</key>
+  <string>:Regular</string>
+  <key>com.fontlab.metricsRight</key>
+  <string>:Regular</string>
+  </dict>
+  </lib>
+</glyph>

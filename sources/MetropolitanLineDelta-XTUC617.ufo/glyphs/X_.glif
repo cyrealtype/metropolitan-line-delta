@@ -1,25 +1,27 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <glyph name="X" format="2">
-  <advance width="1430"/>
+  <advance width="1782"/>
   <unicode hex="0058"/>
   <outline>
     <contour>
-      <point x="1410" y="0" type="line"/>
-      <point x="340" y="1400" type="line"/>
-      <point x="88" y="1400" type="line"/>
-      <point x="1152" y="0" type="line"/>
-    </contour>
-    <contour>
-      <point x="278" y="0" type="line"/>
-      <point x="736" y="600" type="line"/>
-      <point x="608" y="768" type="line"/>
+      <point x="1762" y="1400" type="line"/>
+      <point x="1458" y="1400" type="line"/>
+      <point x="836" y="775" type="line"/>
+      <point x="812" y="775" type="line"/>
       <point x="24" y="0" type="line"/>
+      <point x="339" y="0" type="line"/>
+      <point x="928" y="606" type="line"/>
+      <point x="963" y="606" type="line"/>
     </contour>
     <contour>
-      <point x="1342" y="1400" type="line"/>
-      <point x="1090" y="1400" type="line"/>
-      <point x="694" y="882" type="line"/>
-      <point x="822" y="714" type="line"/>
+      <point x="1761" y="0" type="line"/>
+      <point x="956" y="785" type="line"/>
+      <point x="938" y="785" type="line"/>
+      <point x="309" y="1400" type="line"/>
+      <point x="24" y="1400" type="line"/>
+      <point x="810" y="626" type="line"/>
+      <point x="830" y="626" type="line"/>
+      <point x="1464" y="0" type="line"/>
     </contour>
   </outline>
   <lib>

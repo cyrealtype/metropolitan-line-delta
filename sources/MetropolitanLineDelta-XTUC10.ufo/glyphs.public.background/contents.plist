@@ -2,8 +2,12 @@
 <!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
 <plist version="1.0">
 <dict>
+  <key>C</key>
+  <string>C_.glif</string>
   <key>F</key>
   <string>F_.glif</string>
+  <key>G</key>
+  <string>G_.glif</string>
   <key>M</key>
   <string>M_.glif</string>
   <key>P</key>
