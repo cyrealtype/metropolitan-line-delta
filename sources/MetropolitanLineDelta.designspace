@@ -393,7 +393,7 @@
         <dimension name="YTOS" xvalue="10"/>
       </location>
     </source>
-    <source filename="MetropolitanLineDelta-INKT-20.ufo" name="INKT-20" familyname="Metropolitan Line Delta" stylename="INKT-20">
+    <source filename="MetropolitanLineDelta_INKT-20.ufo" name="INKT-20" familyname="Metropolitan Line Delta" stylename="INKT-20">
       <location>
         <dimension name="wght" xvalue="400"/>
         <dimension name="opsz" xvalue="14"/>
@@ -418,7 +418,7 @@
         <dimension name="YTOS" xvalue="10"/>
       </location>
     </source>
-    <source filename="MetropolitanLineDelta-INKT33.ufo" name="INKT33" familyname="Metropolitan Line Delta" stylename="INKT33">
+    <source filename="MetropolitanLineDelta_INKT33.ufo" name="INKT33" familyname="Metropolitan Line Delta" stylename="INKT33">
       <location>
         <dimension name="wght" xvalue="400"/>
         <dimension name="opsz" xvalue="14"/>
