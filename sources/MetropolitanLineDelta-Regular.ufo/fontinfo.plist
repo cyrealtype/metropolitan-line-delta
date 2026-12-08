@@ -69,7 +69,7 @@
   <key>openTypeNamePreferredFamilyName</key>
   <string>Metropolitan Line Delta</string>
   <key>openTypeNamePreferredSubfamilyName</key>
-  <string>Regular 2</string>
+  <string>Regular</string>
   <key>openTypeNameVersion</key>
   <string>Version 1.003</string>
   <key>openTypeOS2Panose</key>
@@ -146,11 +146,11 @@
     <integer>970</integer>
   </array>
   <key>postscriptFontName</key>
-  <string>MetropolitanLineDelta-Reg2</string>
+  <string>MetropolitanLineDelta-Regular</string>
   <key>postscriptForceBold</key>
   <false/>
   <key>postscriptFullName</key>
-  <string>Metropolitan Line Delta Reg 2</string>
+  <string>Metropolitan Line Delta Regular</string>
   <key>postscriptIsFixedPitch</key>
   <false/>
   <key>postscriptOtherBlues</key>
@@ -169,7 +169,7 @@
   <key>styleMapStyleName</key>
   <string>regular</string>
   <key>styleName</key>
-  <string>Regular 2</string>
+  <string>Regular</string>
   <key>unitsPerEm</key>
   <integer>2000</integer>
   <key>versionMajor</key>
