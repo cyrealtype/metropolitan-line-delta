@@ -1,28 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <glyph name="H" format="2">
-  <advance width="2115"/>
+  <advance width="2114"/>
   <unicode hex="0048"/>
   <outline>
     <contour>
-      <point x="1415" y="0" type="line"/>
-      <point x="2015" y="0" type="line"/>
-      <point x="2015" y="1400" type="line"/>
-      <point x="1415" y="1400" type="line"/>
+      <point x="1414" y="0" type="line"/>
+      <point x="2014" y="0" type="line"/>
+      <point x="2014" y="1400" type="line"/>
+      <point x="1414" y="1400" type="line"/>
     </contour>
     <contour>
-      <point x="701" y="1400" type="line"/>
-      <point x="101" y="1400" type="line"/>
-      <point x="101" y="0" type="line"/>
-      <point x="701" y="0" type="line"/>
+      <point x="700" y="1400" type="line"/>
+      <point x="100" y="1400" type="line"/>
+      <point x="100" y="0" type="line"/>
+      <point x="700" y="0" type="line"/>
     </contour>
     <contour>
-      <point x="1525" y="822" type="line"/>
-      <point x="591" y="822" type="line"/>
-      <point x="591" y="622" type="line"/>
-      <point x="1525" y="622" type="line"/>
+      <point x="1524" y="822" type="line"/>
+      <point x="590" y="822" type="line"/>
+      <point x="590" y="622" type="line"/>
+      <point x="1524" y="622" type="line"/>
     </contour>
   </outline>
-  <guideline angle="90" x="591" y="0"/>
+  <guideline angle="90" x="590" y="0"/>
   <lib>
   <dict>
   <key>com.fontlab.caretAnchors</key>
