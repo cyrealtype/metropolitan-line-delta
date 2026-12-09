@@ -45,10 +45,6 @@
   <dict>
   <key>com.fontlab.caretAnchors</key>
   <true/>
-  <key>com.fontlab.metricsLeft</key>
-  <string>:Regular</string>
-  <key>com.fontlab.metricsRight</key>
-  <string>:Regular</string>
   <key>xyz.fontra.customData</key>
   <dict>
     <key>fontra.glyph.locked</key>

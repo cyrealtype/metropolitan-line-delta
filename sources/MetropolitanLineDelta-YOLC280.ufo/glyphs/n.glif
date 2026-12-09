@@ -28,6 +28,7 @@
       <point x="202" y="790" type="curve"/>
     </contour>
   </outline>
+  <guideline angle="0" x="0" y="610"/>
   <lib>
   <dict>
   <key>com.fontlab.caretAnchors</key>

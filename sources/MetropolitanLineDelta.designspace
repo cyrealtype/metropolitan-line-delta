@@ -63,7 +63,7 @@
       </mapping>
     </mappings>
     <mappings description="">
-      <mapping description="Light">
+      <mapping description="Light opsz14">
         <input>
           <dimension name="Weight" xvalue="1"/>
           <dimension name="wght" xvalue="1"/>
@@ -73,10 +73,10 @@
         <output>
           <dimension name="XOPQ" xvalue="5"/>
           <dimension name="YOPQ" xvalue="5"/>
-          <dimension name="XOUC" xvalue="5"/>
-          <dimension name="XOLC" xvalue="5"/>
-          <dimension name="YOUC" xvalue="5"/>
-          <dimension name="YOLC" xvalue="5"/>
+          <dimension name="XOUC" xvalue="40"/>
+          <dimension name="XOLC" xvalue="40"/>
+          <dimension name="YOUC" xvalue="40"/>
+          <dimension name="YOLC" xvalue="40"/>
           <dimension name="STUI" xvalue="8"/>
           <dimension name="STUO" xvalue="8"/>
           <dimension name="XTRA" xvalue="357"/>
@@ -88,13 +88,15 @@
           <dimension name="YTLC" xvalue="475"/>
           <dimension name="XNCT" xvalue="20"/>
           <dimension name="YTOS" xvalue="5"/>
-          <dimension name="XTSP" xvalue="72.5"/>
+          <dimension name="XTSP" xvalue="92"/>
         </output>
       </mapping>
-      <mapping description="Black">
+      <mapping description="Black opsz14">
         <input>
           <dimension name="Weight" xvalue="1000"/>
           <dimension name="wght" xvalue="1000"/>
+          <dimension name="opsz" xvalue="14"/>
+          <dimension name="width" xvalue="100"/>
         </input>
         <output>
           <dimension name="XOPQ" xvalue="280"/>
@@ -107,6 +109,13 @@
           <dimension name="XTLC" xvalue="170"/>
           <dimension name="YOMB" xvalue="60"/>
           <dimension name="YOPQ" xvalue="260"/>
+          <dimension name="STUI" xvalue="8"/>
+          <dimension name="STUO" xvalue="8"/>
+          <dimension name="YTDE" xvalue="450"/>
+          <dimension name="INKT" xvalue="0"/>
+          <dimension name="YTLC" xvalue="475"/>
+          <dimension name="XNCT" xvalue="10"/>
+          <dimension name="YTOS" xvalue="10"/>
         </output>
       </mapping>
     </mappings>
@@ -150,7 +159,7 @@
           <dimension name="YOMB" xvalue="100"/>
           <dimension name="YTDE" xvalue="450"/>
           <dimension name="INKT" xvalue="0"/>
-          <dimension name="YTLC" xvalue="585"/>
+          <dimension name="YTLC" xvalue="520"/>
           <dimension name="XOPQ" xvalue="120"/>
           <dimension name="XTUC" xvalue="400"/>
           <dimension name="XTLC" xvalue="400"/>
@@ -177,28 +186,26 @@
           <dimension name="XTLC" xvalue="357"/>
           <dimension name="YOMB" xvalue="100"/>
           <dimension name="YTDE" xvalue="450"/>
-          <dimension name="XTSP" xvalue="33.551973"/>
+          <dimension name="XTSP" xvalue="45.113183"/>
           <dimension name="YOPQ" xvalue="100"/>
           <dimension name="XOUC" xvalue="110"/>
-          <dimension name="YTLC" xvalue="405"/>
+          <dimension name="YTLC" xvalue="449.549898"/>
         </output>
       </mapping>
-      <mapping description="wdth-50">
+      <mapping description="opsz14 wdth-50">
         <input>
           <dimension name="wght" xvalue="400"/>
           <dimension name="opsz" xvalue="14"/>
           <dimension name="width" xvalue="50"/>
         </input>
         <output>
-          <dimension name="XTSP" xvalue="22.479972"/>
+          <dimension name="XTSP" xvalue="90"/>
           <dimension name="XOPQ" xvalue="110"/>
           <dimension name="YOPQ" xvalue="100"/>
           <dimension name="YOLC" xvalue="76"/>
-          <dimension name="STUI" xvalue="502"/>
-          <dimension name="STUO" xvalue="315"/>
-          <dimension name="XTRA" xvalue="10"/>
-          <dimension name="XTUC" xvalue="10"/>
-          <dimension name="XTLC" xvalue="10"/>
+          <dimension name="XTRA" xvalue="360"/>
+          <dimension name="XTUC" xvalue="360"/>
+          <dimension name="XTLC" xvalue="360"/>
           <dimension name="YOMB" xvalue="100"/>
           <dimension name="YTDE" xvalue="450"/>
           <dimension name="INKT" xvalue="0"/>
@@ -207,16 +214,18 @@
           <dimension name="XOLC" xvalue="70"/>
           <dimension name="YOUC" xvalue="70"/>
           <dimension name="XNCT" xvalue="10"/>
+          <dimension name="STUO" xvalue="8"/>
+          <dimension name="STUI" xvalue="8"/>
         </output>
       </mapping>
-      <mapping description="wdth-200">
+      <mapping description="opsz14 wdth-200">
         <input>
           <dimension name="wght" xvalue="400"/>
           <dimension name="opsz" xvalue="14"/>
           <dimension name="width" xvalue="200"/>
         </input>
         <output>
-          <dimension name="XTSP" xvalue="72.5"/>
+          <dimension name="XTSP" xvalue="82"/>
           <dimension name="XOPQ" xvalue="110"/>
           <dimension name="YOPQ" xvalue="100"/>
           <dimension name="XOUC" xvalue="110"/>
@@ -233,6 +242,7 @@
           <dimension name="INKT" xvalue="0"/>
           <dimension name="YTLC" xvalue="475"/>
           <dimension name="XNCT" xvalue="10"/>
+          <dimension name="YTOS" xvalue="10"/>
         </output>
       </mapping>
       <mapping description="wght1-wdth50">
@@ -289,29 +299,31 @@
           <dimension name="YTOS" xvalue="5"/>
         </output>
       </mapping>
-      <mapping description="Black Cond">
+      <mapping description="Black Cond opsz14">
         <input>
           <dimension name="wght" xvalue="1000"/>
           <dimension name="opsz" xvalue="14"/>
           <dimension name="width" xvalue="50"/>
         </input>
         <output>
-          <dimension name="XTSP" xvalue="37.080413"/>
-          <dimension name="XOPQ" xvalue="300"/>
-          <dimension name="YOPQ" xvalue="208"/>
-          <dimension name="XOUC" xvalue="300"/>
-          <dimension name="XOLC" xvalue="300"/>
-          <dimension name="YOUC" xvalue="280"/>
+          <dimension name="XTSP" xvalue="65.215462"/>
+          <dimension name="XOPQ" xvalue="278.346996"/>
+          <dimension name="YOPQ" xvalue="260.435437"/>
+          <dimension name="XOUC" xvalue="277.681432"/>
+          <dimension name="XOLC" xvalue="278.346996"/>
+          <dimension name="YOUC" xvalue="257.953674"/>
           <dimension name="YOLC" xvalue="113.309133"/>
-          <dimension name="XTRA" xvalue="10"/>
-          <dimension name="XTUC" xvalue="10"/>
-          <dimension name="XTLC" xvalue="10"/>
-          <dimension name="YOMB" xvalue="100"/>
+          <dimension name="XTRA" xvalue="97.235993"/>
+          <dimension name="XTUC" xvalue="91.758066"/>
+          <dimension name="XTLC" xvalue="91.758066"/>
+          <dimension name="YOMB" xvalue="60"/>
           <dimension name="YTDE" xvalue="450"/>
           <dimension name="INKT" xvalue="0"/>
           <dimension name="XNCT" xvalue="10"/>
           <dimension name="STUI" xvalue="8"/>
           <dimension name="STUO" xvalue="70"/>
+          <dimension name="YTOS" xvalue="10"/>
+          <dimension name="YTLC" xvalue="564.071971"/>
         </output>
       </mapping>
       <mapping description="Black Wide opsz8">
@@ -363,6 +375,60 @@
           <dimension name="XTRA" xvalue="500"/>
           <dimension name="XTUC" xvalue="500"/>
           <dimension name="XNCT" xvalue="10"/>
+        </output>
+      </mapping>
+      <mapping description="default opsz 14px">
+        <input>
+          <dimension name="wght" xvalue="400"/>
+          <dimension name="opsz" xvalue="14"/>
+          <dimension name="width" xvalue="100"/>
+        </input>
+        <output>
+          <dimension name="XTSP" xvalue="84"/>
+          <dimension name="XOPQ" xvalue="110"/>
+          <dimension name="YOPQ" xvalue="100"/>
+          <dimension name="XOUC" xvalue="110"/>
+          <dimension name="XOLC" xvalue="110"/>
+          <dimension name="YOUC" xvalue="100"/>
+          <dimension name="YOLC" xvalue="100"/>
+          <dimension name="STUI" xvalue="8"/>
+          <dimension name="STUO" xvalue="8"/>
+          <dimension name="XTRA" xvalue="357"/>
+          <dimension name="XTUC" xvalue="357"/>
+          <dimension name="XTLC" xvalue="357"/>
+          <dimension name="YOMB" xvalue="100"/>
+          <dimension name="YTDE" xvalue="450"/>
+          <dimension name="INKT" xvalue="0"/>
+          <dimension name="YTLC" xvalue="475"/>
+          <dimension name="XNCT" xvalue="10"/>
+          <dimension name="YTOS" xvalue="10"/>
+        </output>
+      </mapping>
+      <mapping description="Black Wide opsz14">
+        <input>
+          <dimension name="wght" xvalue="1000"/>
+          <dimension name="opsz" xvalue="14"/>
+          <dimension name="width" xvalue="200"/>
+        </input>
+        <output>
+          <dimension name="XOPQ" xvalue="300"/>
+          <dimension name="XTSP" xvalue="90"/>
+          <dimension name="YOPQ" xvalue="280"/>
+          <dimension name="XOUC" xvalue="277"/>
+          <dimension name="XOLC" xvalue="277"/>
+          <dimension name="YOUC" xvalue="100"/>
+          <dimension name="YOLC" xvalue="100"/>
+          <dimension name="STUI" xvalue="8"/>
+          <dimension name="STUO" xvalue="8"/>
+          <dimension name="XTRA" xvalue="510"/>
+          <dimension name="XTUC" xvalue="510"/>
+          <dimension name="XTLC" xvalue="510"/>
+          <dimension name="YOMB" xvalue="100"/>
+          <dimension name="YTDE" xvalue="450"/>
+          <dimension name="INKT" xvalue="0"/>
+          <dimension name="YTLC" xvalue="475"/>
+          <dimension name="XNCT" xvalue="10"/>
+          <dimension name="YTOS" xvalue="10"/>
         </output>
       </mapping>
     </mappings>

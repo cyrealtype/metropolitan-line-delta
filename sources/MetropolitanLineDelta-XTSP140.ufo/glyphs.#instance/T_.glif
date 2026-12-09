@@ -1,18 +1,18 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <glyph name="T" format="2">
-  <advance width="640"/>
+  <advance width="1152"/>
   <outline>
     <contour>
-      <point x="600" y="1200" type="line"/>
-      <point x="600" y="1400" type="line"/>
+      <point x="1112" y="1200" type="line"/>
+      <point x="1112" y="1400" type="line"/>
       <point x="40" y="1400" type="line"/>
       <point x="40" y="1200" type="line"/>
     </contour>
     <contour>
-      <point x="210" y="1300" type="line"/>
-      <point x="210" y="0" type="line"/>
-      <point x="430" y="0" type="line"/>
-      <point x="430" y="1300" type="line"/>
+      <point x="466" y="1300" type="line"/>
+      <point x="466" y="0" type="line"/>
+      <point x="686" y="0" type="line"/>
+      <point x="686" y="1300" type="line"/>
     </contour>
   </outline>
   <guideline angle="0" x="0" y="1300"/>
@@ -20,10 +20,6 @@
   <dict>
   <key>com.fontlab.caretAnchors</key>
   <true/>
-  <key>com.fontlab.metricsLeft</key>
-  <string>:Regular</string>
-  <key>com.fontlab.metricsRight</key>
-  <string>:Regular</string>
   <key>public.markColor</key>
   <string>0.812,1,0.6,1</string>
   </dict>
