@@ -15,7 +15,7 @@
     <key>com.fontlab.layer.service</key>
     <false/>
     <key>com.fontlab.layer.wireframe</key>
-    <false/>
+    <true/>
   </dict>
 </dict>
 </plist>

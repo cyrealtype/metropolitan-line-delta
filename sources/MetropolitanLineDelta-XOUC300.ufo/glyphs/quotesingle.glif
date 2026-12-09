@@ -1,13 +1,13 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <glyph name="quotesingle" format="2">
-  <advance width="360"/>
+  <advance width="460"/>
   <unicode hex="0027"/>
   <outline>
     <contour>
       <point x="146" y="914" type="line"/>
-      <point x="218" y="914" type="line"/>
-      <point x="280" y="1200" type="line"/>
-      <point x="280" y="1400" type="line"/>
+      <point x="318" y="914" type="line"/>
+      <point x="380" y="1200" type="line"/>
+      <point x="380" y="1400" type="line"/>
       <point x="80" y="1400" type="line"/>
       <point x="80" y="1200" type="line"/>
     </contour>

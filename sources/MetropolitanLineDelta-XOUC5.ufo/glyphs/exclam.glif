@@ -1,23 +1,24 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <glyph name="exclam" format="2">
-  <advance width="564"/>
+  <advance width="332"/>
   <unicode hex="0021"/>
   <outline>
     <contour>
-      <point x="228" y="312" type="line"/>
-      <point x="340" y="312" type="line"/>
-      <point x="402" y="1224" type="line"/>
-      <point x="402" y="1400" type="line"/>
-      <point x="162" y="1400" type="line"/>
-      <point x="162" y="1224" type="line"/>
+      <point x="160" y="312" type="line"/>
+      <point x="170" y="312" type="line"/>
+      <point x="182" y="1224" type="line"/>
+      <point x="182" y="1400" type="line"/>
+      <point x="144" y="1400" type="line"/>
+      <point x="144" y="1224" type="line"/>
     </contour>
     <contour>
-      <point x="282" y="-34" type="line"/>
-      <point x="424" y="108" type="line"/>
-      <point x="282" y="250" type="line"/>
-      <point x="140" y="108" type="line"/>
+      <point x="166" y="-8" type="line"/>
+      <point x="192" y="18" type="line"/>
+      <point x="166" y="44" type="line"/>
+      <point x="140" y="18" type="line"/>
     </contour>
   </outline>
+  <guideline angle="90" x="166" y="0"/>
   <lib>
   <dict>
   <key>com.fontlab.caretAnchors</key>

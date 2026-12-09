@@ -10,7 +10,15 @@
   <string>X_.glif</string>
   <key>asciitilde</key>
   <string>asciitilde.glif</string>
+  <key>colon</key>
+  <string>colon.glif</string>
+  <key>exclam</key>
+  <string>exclam.glif</string>
   <key>nine</key>
   <string>nine.glif</string>
+  <key>quotedbl</key>
+  <string>quotedbl.glif</string>
+  <key>semicolon</key>
+  <string>semicolon.glif</string>
 </dict>
 </plist>

@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="quotedbl" format="2">
+  <advance width="700"/>
+  <outline>
+    <contour>
+      <point x="236" y="914" type="line"/>
+      <point x="308" y="914" type="line"/>
+      <point x="370" y="1200" type="line"/>
+      <point x="370" y="1400" type="line"/>
+      <point x="170" y="1400" type="line"/>
+      <point x="170" y="1200" type="line"/>
+    </contour>
+    <contour>
+      <point x="576" y="914" type="line"/>
+      <point x="648" y="914" type="line"/>
+      <point x="710" y="1200" type="line"/>
+      <point x="710" y="1400" type="line"/>
+      <point x="510" y="1400" type="line"/>
+      <point x="510" y="1200" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+  <dict>
+  <key>com.fontlab.caretAnchors</key>
+  <true/>
+  </dict>
+  </lib>
+</glyph>
