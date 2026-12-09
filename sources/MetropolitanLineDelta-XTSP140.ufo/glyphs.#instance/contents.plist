@@ -12,8 +12,6 @@
   <string>Q_.glif</string>
   <key>R</key>
   <string>R_.glif</string>
-  <key>T</key>
-  <string>T_.glif</string>
   <key>U</key>
   <string>U_.glif</string>
   <key>ampersand</key>
@@ -66,8 +64,6 @@
   <string>h.glif</string>
   <key>hyphen</key>
   <string>hyphen.glif</string>
-  <key>i</key>
-  <string>i.glif</string>
   <key>j</key>
   <string>j.glif</string>
   <key>k</key>
@@ -84,10 +80,6 @@
   <string>nine.glif</string>
   <key>numbersign</key>
   <string>numbersign.glif</string>
-  <key>o</key>
-  <string>o.glif</string>
-  <key>p</key>
-  <string>p.glif</string>
   <key>parenleft</key>
   <string>parenleft.glif</string>
   <key>parenright</key>
