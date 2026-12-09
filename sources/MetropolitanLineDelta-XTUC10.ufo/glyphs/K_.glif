@@ -1,25 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <glyph name="K" format="2">
-  <advance width="606"/>
+  <advance width="704"/>
   <unicode hex="004B"/>
   <outline>
     <contour>
-      <point x="316" y="692" type="line"/>
-      <point x="502" y="840" type="line"/>
-      <point x="582" y="0" type="line"/>
-      <point x="383" y="0" type="line"/>
-    </contour>
-    <contour>
       <point x="320" y="1400" type="line"/>
+      <point x="320" y="843" type="line"/>
+      <point x="300" y="854" type="line"/>
+      <point x="329" y="854" type="line"/>
+      <point x="300" y="844" type="line"/>
+      <point x="388" y="1400" type="line"/>
+      <point x="680" y="1400" type="line"/>
+      <point x="351" y="614" type="line"/>
+      <point x="320" y="646" type="line"/>
       <point x="320" y="0" type="line"/>
       <point x="100" y="0" type="line"/>
       <point x="100" y="1400" type="line"/>
     </contour>
     <contour>
-      <point x="309" y="763" type="line"/>
-      <point x="383" y="1400" type="line"/>
-      <point x="582" y="1400" type="line"/>
-      <point x="493" y="614" type="line"/>
+      <point x="275" y="692" type="line"/>
+      <point x="442" y="840" type="line"/>
+      <point x="486" y="670" type="line"/>
+      <point x="660" y="0" type="line"/>
+      <point x="372" y="0" type="line"/>
     </contour>
   </outline>
   <guideline angle="90" x="150" y="0"/>

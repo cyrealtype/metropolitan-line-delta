@@ -4,22 +4,25 @@
   <unicode hex="004B"/>
   <outline>
     <contour>
-      <point x="275" y="692" type="line"/>
-      <point x="442" y="840" type="line"/>
-      <point x="1240" y="0" type="line"/>
-      <point x="952" y="0" type="line"/>
-    </contour>
-    <contour>
       <point x="320" y="1400" type="line"/>
+      <point x="320" y="713" type="line"/>
+      <point x="300" y="724" type="line"/>
+      <point x="329" y="724" type="line"/>
+      <point x="300" y="714" type="line"/>
+      <point x="1072" y="1400" type="line"/>
+      <point x="1087" y="1400" type="line"/>
+      <point x="320" y="718" type="line"/>
+      <point x="320" y="646" type="line"/>
       <point x="320" y="0" type="line"/>
       <point x="100" y="0" type="line"/>
       <point x="100" y="1400" type="line"/>
     </contour>
     <contour>
-      <point x="343" y="623" type="line"/>
-      <point x="1224" y="1400" type="line"/>
-      <point x="1240" y="1400" type="line"/>
-      <point x="351" y="614" type="line"/>
+      <point x="274" y="691" type="line"/>
+      <point x="442" y="840" type="line"/>
+      <point x="604" y="670" type="line"/>
+      <point x="1240" y="0" type="line"/>
+      <point x="952" y="0" type="line"/>
     </contour>
   </outline>
   <guideline angle="90" x="606" y="0"/>
